@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: purple;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 20rem;
+  margin: 5rem auto;
+  background-color: rgb(62, 0, 62);
+  align-items: center;
+  padding: 2.5rem;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+/* Form element styles (flattened for valid CSS) */
+.form label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.form input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 4px;
+}
+.form .submit {
+  text-align: center;
+  margin: 1rem;
+}
+.form .submit button {
+  border: none;
+  padding: 0.8rem;
+  width: 10rem;
+  border-radius: 0.5rem;
+}
+.form .submit button:hover {
+  background-color: purple;
+  cursor: pointer;
+  color: white;
+  transition: 0.25s;
+}
+.form .register {
+  margin-top: 1.5rem;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.form .register a {
+  color: lightpink;
+  text-decoration: none;
+  font-weight: bold;
+}
+.form .register a:hover {
+  text-decoration: underline;
+}
+
+/* Error message styles */
+.error-message {
+  color: #ffb3b3;
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+}
+
+/* Success message */
+.success-message {
+  color: #d4ffd8;
+  background-color: rgba(0, 80, 0, 0.12);
+  padding: 0.5rem;
+  border-radius: 4px;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive tweak */
+@media (max-width: 480px) {
+  .container {
+    margin: 2rem auto;
+    padding: 1.5rem;
+  }
+  h2 { font-size: 1.5rem; }
+}
+
+
